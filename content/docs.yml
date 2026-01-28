@@ -1,0 +1,81 @@
+docs:
+  # Product-level documentation
+  - scope: product
+    scopeId: game-platform
+    title: Platform Architecture Overview
+    type: ADR
+    url: https://docs.example.com/game-platform/architecture
+    owner: Marcus Johnson
+
+  - scope: product
+    scopeId: game-platform
+    title: Getting Started Guide
+    type: Guide
+    url: https://docs.example.com/game-platform/getting-started
+    owner: Sarah Chen
+
+  # Web Portal docs
+  - scope: app
+    scopeId: web-portal
+    title: Web Portal API Reference
+    type: API
+    url: https://docs.example.com/web-portal/api
+    owner: Alex Rivera
+
+  - scope: app
+    scopeId: web-portal
+    title: Authentication Flow Guide
+    type: Guide
+    url: https://docs.example.com/web-portal/auth-guide
+    owner: Alex Rivera
+
+  - scope: app
+    scopeId: web-portal
+    title: Incident Response Runbook
+    type: Runbook
+    url: https://docs.example.com/web-portal/incident-runbook
+    owner: DevOps Team
+
+  # Desktop Client docs
+  - scope: app
+    scopeId: desktop-client
+    title: Desktop Client SDK
+    type: API
+    url: https://docs.example.com/desktop-client/sdk
+    owner: Chris Wong
+
+  - scope: app
+    scopeId: desktop-client
+    title: Auto-Update System ADR
+    type: ADR
+    url: https://docs.example.com/desktop-client/adr-auto-update
+    owner: Chris Wong
+
+  - scope: app
+    scopeId: desktop-client
+    title: Overlay Integration Guide
+    type: Guide
+    url: https://docs.example.com/desktop-client/overlay-guide
+    owner: Chris Wong
+
+  # Mobile App docs
+  - scope: app
+    scopeId: mobile-app
+    title: Mobile API Reference
+    type: API
+    url: https://docs.example.com/mobile-app/api
+    owner: Jordan Lee
+
+  - scope: app
+    scopeId: mobile-app
+    title: Push Notification Setup
+    type: Guide
+    url: https://docs.example.com/mobile-app/push-notifications
+    owner: Jordan Lee
+
+  - scope: app
+    scopeId: mobile-app
+    title: Mobile Release Runbook
+    type: Runbook
+    url: https://docs.example.com/mobile-app/release-runbook
+    owner: DevOps Team

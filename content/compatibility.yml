@@ -1,0 +1,45 @@
+rules:
+  - appA: desktop-client
+    rangeA: ">=2.7.0"
+    appB: web-portal
+    rangeB: ">=3.4.0"
+    status: compatible
+    notes: Full feature parity for cloud saves and social features
+    evidenceLink: https://jira.example.com/browse/GP-1234
+
+  - appA: desktop-client
+    rangeA: "<2.5.0"
+    appB: web-portal
+    rangeB: ">=3.0.0"
+    status: incompatible
+    notes: Legacy desktop clients use deprecated auth flow removed in Web Portal 3.0
+    evidenceLink: https://jira.example.com/browse/GP-890
+
+  - appA: mobile-app
+    rangeA: ">=1.5.0"
+    appB: desktop-client
+    rangeB: ">=2.6.0"
+    status: compatible
+    notes: Remote play streaming requires both apps on matching protocol v2
+
+  - appA: mobile-app
+    rangeA: "<1.4.0"
+    appB: desktop-client
+    rangeB: ">=2.7.0"
+    status: incompatible
+    notes: Streaming protocol v2 not supported in older mobile versions
+    evidenceLink: https://jira.example.com/browse/GP-1456
+
+  - appA: web-portal
+    rangeA: ">=3.2.0"
+    appB: mobile-app
+    rangeB: ">=1.3.0"
+    status: compatible
+    notes: Cross-platform purchase sync fully supported
+
+  - appA: desktop-client
+    rangeA: "2.6.x"
+    appB: mobile-app
+    rangeB: "1.5.x"
+    status: unverified
+    notes: Combination not yet tested in QA

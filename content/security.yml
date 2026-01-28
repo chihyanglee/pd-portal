@@ -1,0 +1,30 @@
+summaries:
+  - appId: web-portal
+    lastScanDate: "2025-01-15"
+    tool: Snyk
+    counts:
+      critical: 0
+      high: 1
+      medium: 3
+      low: 8
+    reportUrl: https://security.example.com/reports/web-portal/2025-01-15
+
+  - appId: desktop-client
+    lastScanDate: "2025-01-14"
+    tool: Snyk
+    counts:
+      critical: 1
+      high: 2
+      medium: 5
+      low: 12
+    reportUrl: https://security.example.com/reports/desktop-client/2025-01-14
+
+  - appId: mobile-app
+    lastScanDate: "2025-01-16"
+    tool: Snyk
+    counts:
+      critical: 0
+      high: 0
+      medium: 2
+      low: 4
+    reportUrl: https://security.example.com/reports/mobile-app/2025-01-16

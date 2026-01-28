@@ -1,0 +1,33 @@
+apps:
+  - appId: web-portal
+    productId: game-platform
+    name: Web Portal
+    platform: web
+    description: |
+      Browser-based interface for managing game library, purchases, and account settings.
+      Supports all modern browsers with responsive design for mobile web.
+    repoUrl: https://github.com/example/game-platform-web
+    latestVersion: "3.4.0"
+    docsRootUrl: https://docs.example.com/web-portal
+
+  - appId: desktop-client
+    productId: game-platform
+    name: Desktop Client
+    platform: desktop
+    description: |
+      Native desktop application for Windows and macOS. Provides game downloads,
+      automatic updates, overlay features, and offline mode support.
+    repoUrl: https://github.com/example/game-platform-desktop
+    latestVersion: "2.7.0"
+    docsRootUrl: https://docs.example.com/desktop-client
+
+  - appId: mobile-app
+    productId: game-platform
+    name: Mobile App
+    platform: ios/android
+    description: |
+      Mobile companion app for iOS and Android. Enables remote game purchases,
+      social features, and streaming games from desktop to mobile device.
+    repoUrl: https://github.com/example/game-platform-mobile
+    latestVersion: "1.5.2"
+    docsRootUrl: https://docs.example.com/mobile-app

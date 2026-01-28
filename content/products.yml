@@ -1,0 +1,23 @@
+products:
+  - productId: game-platform
+    name: Game Platform
+    description: |
+      A comprehensive gaming platform that enables players to discover, purchase,
+      and play games across multiple devices. The platform includes social features,
+      achievement tracking, and cloud save synchronization.
+    owners:
+      - name: Sarah Chen
+        email: sarah.chen@example.com
+        role: Product Lead
+      - name: Marcus Johnson
+        email: marcus.j@example.com
+        role: Engineering Lead
+    tags:
+      - gaming
+      - cross-platform
+      - social
+      - cloud-sync
+    apps:
+      - web-portal
+      - desktop-client
+      - mobile-app

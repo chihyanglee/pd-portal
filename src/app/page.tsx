@@ -19,8 +19,8 @@ export default async function Dashboard() {
   return (
     <div>
       <PageHeader
-        title="Dashboard"
-        description="Overview of products, apps, and recent releases"
+        title="儀表板"
+        description="產品、應用程式與近期版本發布概覽"
       />
 
       {/* Alerts Section */}
@@ -29,28 +29,27 @@ export default async function Dashboard() {
           {criticalVulns.map((vuln) => {
             const app = apps.find((a) => a.appId === vuln.appId);
             return (
-              <AlertCard key={vuln.appId} type="error" title="Critical Vulnerability">
+              <AlertCard key={vuln.appId} type="error" title="嚴重漏洞">
                 <Link href={`/apps/${vuln.appId}`} className="font-medium hover:underline">
                   {app?.name || vuln.appId}
                 </Link>{" "}
-                has {vuln.counts.critical} critical vulnerabilit{vuln.counts.critical > 1 ? "ies" : "y"}.{" "}
+                有 {vuln.counts.critical} 個嚴重漏洞。{" "}
                 <a
                   href={vuln.reportUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline"
                 >
-                  View report
+                  查看報告
                 </a>
               </AlertCard>
             );
           })}
           {incompatibleRules.length > 0 && (
-            <AlertCard type="warning" title="Compatibility Issues">
-              {incompatibleRules.length} incompatible version combination
-              {incompatibleRules.length > 1 ? "s" : ""} detected.{" "}
+            <AlertCard type="warning" title="相容性問題">
+              偵測到 {incompatibleRules.length} 個不相容的版本組合。{" "}
               <Link href="/compatibility" className="underline">
-                View details
+                查看詳情
               </Link>
             </AlertCard>
           )}
@@ -59,7 +58,7 @@ export default async function Dashboard() {
 
       {/* App Version Cards */}
       <section className="mb-8">
-        <h2 className="text-xl font-semibold mb-4">Latest Versions</h2>
+        <h2 className="text-xl font-semibold mb-4">最新版本</h2>
         <div className="grid gap-4 md:grid-cols-3">
           {apps.map((app) => {
             const security = securitySummaries.find((s) => s.appId === app.appId);
@@ -95,9 +94,9 @@ export default async function Dashboard() {
       {/* Recent Releases */}
       <section>
         <div className="flex items-center justify-between mb-4">
-          <h2 className="text-xl font-semibold">Recent Releases</h2>
+          <h2 className="text-xl font-semibold">近期版本發布</h2>
           <Link href="/releases" className="text-sm text-muted-foreground hover:underline">
-            View all
+            查看全部
           </Link>
         </div>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">

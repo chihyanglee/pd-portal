@@ -20,19 +20,19 @@ export default async function ReleasesPage() {
   return (
     <div>
       <PageHeader
-        title="Releases"
-        description="All release notes across applications"
+        title="版本發布"
+        description="所有應用程式的版本說明"
       />
 
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead>App</TableHead>
-            <TableHead>Version</TableHead>
-            <TableHead>Date</TableHead>
-            <TableHead>Channel</TableHead>
-            <TableHead>Breaking</TableHead>
-            <TableHead>Highlights</TableHead>
+            <TableHead>應用程式</TableHead>
+            <TableHead>版本</TableHead>
+            <TableHead>日期</TableHead>
+            <TableHead>頻道</TableHead>
+            <TableHead>重大變更</TableHead>
+            <TableHead>重點</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>
@@ -57,7 +57,7 @@ export default async function ReleasesPage() {
                   </Link>
                 </TableCell>
                 <TableCell>
-                  {new Date(release.date).toLocaleDateString("en-US", {
+                  {new Date(release.date).toLocaleDateString("zh-TW", {
                     year: "numeric",
                     month: "short",
                     day: "numeric",
@@ -68,7 +68,7 @@ export default async function ReleasesPage() {
                 </TableCell>
                 <TableCell>
                   {release.breaking.length > 0 ? (
-                    <Badge variant="destructive">Yes</Badge>
+                    <Badge variant="destructive">是</Badge>
                   ) : (
                     <span className="text-muted-foreground">—</span>
                   )}

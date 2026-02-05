@@ -11,7 +11,7 @@ interface ReleaseCardProps {
 }
 
 export function ReleaseCard({ release, app, showAppName = true }: ReleaseCardProps) {
-  const formattedDate = new Date(release.date).toLocaleDateString("en-US", {
+  const formattedDate = new Date(release.date).toLocaleDateString("zh-TW", {
     year: "numeric",
     month: "short",
     day: "numeric",
@@ -32,7 +32,7 @@ export function ReleaseCard({ release, app, showAppName = true }: ReleaseCardPro
           <div className="flex gap-2">
             <ChannelBadge channel={release.channel} />
             {release.breaking.length > 0 && (
-              <Badge variant="destructive">Breaking</Badge>
+              <Badge variant="destructive">重大變更</Badge>
             )}
           </div>
         </div>

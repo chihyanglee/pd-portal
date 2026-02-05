@@ -65,7 +65,7 @@ export default async function AppDetailPage({ params }: Props) {
 
       <div className="mb-6">
         <p className="text-muted-foreground">
-          Part of{" "}
+          隸屬於{" "}
           <Link
             href={`/products/${app.productId}`}
             className="font-medium hover:underline"
@@ -77,30 +77,30 @@ export default async function AppDetailPage({ params }: Props) {
 
       <Tabs defaultValue="overview">
         <TabsList>
-          <TabsTrigger value="overview">Overview</TabsTrigger>
-          <TabsTrigger value="releases">Releases ({releases.length})</TabsTrigger>
-          <TabsTrigger value="docs">Docs ({docs.length})</TabsTrigger>
-          <TabsTrigger value="security">Security</TabsTrigger>
-          <TabsTrigger value="compatibility">Compatibility</TabsTrigger>
+          <TabsTrigger value="overview">概覽</TabsTrigger>
+          <TabsTrigger value="releases">版本發布 ({releases.length})</TabsTrigger>
+          <TabsTrigger value="docs">文件 ({docs.length})</TabsTrigger>
+          <TabsTrigger value="security">安全性</TabsTrigger>
+          <TabsTrigger value="compatibility">相容性</TabsTrigger>
         </TabsList>
 
         <TabsContent value="overview" className="mt-6">
           <div className="grid gap-6 md:grid-cols-2">
             <Card>
               <CardHeader>
-                <CardTitle>Details</CardTitle>
+                <CardTitle>詳細資訊</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div>
-                  <p className="text-sm text-muted-foreground">Latest Version</p>
+                  <p className="text-sm text-muted-foreground">最新版本</p>
                   <p className="text-xl font-bold">v{app.latestVersion}</p>
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground">Platform</p>
+                  <p className="text-sm text-muted-foreground">平台</p>
                   <p>{app.platform}</p>
                 </div>
                 <div>
-                  <p className="text-sm text-muted-foreground">Repository</p>
+                  <p className="text-sm text-muted-foreground">程式碼庫</p>
                   <a
                     href={app.repoUrl}
                     target="_blank"
@@ -113,7 +113,7 @@ export default async function AppDetailPage({ params }: Props) {
                 </div>
                 {app.docsRootUrl && (
                   <div>
-                    <p className="text-sm text-muted-foreground">Documentation</p>
+                    <p className="text-sm text-muted-foreground">文件</p>
                     <a
                       href={app.docsRootUrl}
                       target="_blank"
@@ -130,7 +130,7 @@ export default async function AppDetailPage({ params }: Props) {
 
             <Card>
               <CardHeader>
-                <CardTitle>Description</CardTitle>
+                <CardTitle>說明</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground whitespace-pre-line">
@@ -145,11 +145,11 @@ export default async function AppDetailPage({ params }: Props) {
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead>Version</TableHead>
-                <TableHead>Date</TableHead>
-                <TableHead>Channel</TableHead>
-                <TableHead>Breaking</TableHead>
-                <TableHead>Highlights</TableHead>
+                <TableHead>版本</TableHead>
+                <TableHead>日期</TableHead>
+                <TableHead>頻道</TableHead>
+                <TableHead>重大變更</TableHead>
+                <TableHead>重點</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -164,7 +164,7 @@ export default async function AppDetailPage({ params }: Props) {
                     </Link>
                   </TableCell>
                   <TableCell>
-                    {new Date(release.date).toLocaleDateString("en-US", {
+                    {new Date(release.date).toLocaleDateString("zh-TW", {
                       year: "numeric",
                       month: "short",
                       day: "numeric",
@@ -175,7 +175,7 @@ export default async function AppDetailPage({ params }: Props) {
                   </TableCell>
                   <TableCell>
                     {release.breaking.length > 0 ? (
-                      <Badge variant="destructive">Yes</Badge>
+                      <Badge variant="destructive">是</Badge>
                     ) : (
                       <span className="text-muted-foreground">—</span>
                     )}
@@ -213,7 +213,7 @@ export default async function AppDetailPage({ params }: Props) {
                   {doc.owner && (
                     <CardContent>
                       <p className="text-sm text-muted-foreground">
-                        Owner: {doc.owner}
+                        負責人：{doc.owner}
                       </p>
                     </CardContent>
                   )}
@@ -221,7 +221,7 @@ export default async function AppDetailPage({ params }: Props) {
               ))}
             </div>
           ) : (
-            <p className="text-muted-foreground">No documentation links available.</p>
+            <p className="text-muted-foreground">無可用的文件連結。</p>
           )}
         </TabsContent>
 
@@ -229,14 +229,14 @@ export default async function AppDetailPage({ params }: Props) {
           {security ? (
             <Card>
               <CardHeader>
-                <CardTitle>Security Scan Summary</CardTitle>
+                <CardTitle>安全掃描摘要</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="grid gap-4 md:grid-cols-2">
                   <div>
-                    <p className="text-sm text-muted-foreground">Last Scan</p>
+                    <p className="text-sm text-muted-foreground">上次掃描</p>
                     <p>
-                      {new Date(security.lastScanDate).toLocaleDateString("en-US", {
+                      {new Date(security.lastScanDate).toLocaleDateString("zh-TW", {
                         year: "numeric",
                         month: "long",
                         day: "numeric",
@@ -244,13 +244,13 @@ export default async function AppDetailPage({ params }: Props) {
                     </p>
                   </div>
                   <div>
-                    <p className="text-sm text-muted-foreground">Tool</p>
+                    <p className="text-sm text-muted-foreground">工具</p>
                     <p>{security.tool}</p>
                   </div>
                 </div>
 
                 <div>
-                  <p className="text-sm text-muted-foreground mb-2">Vulnerabilities</p>
+                  <p className="text-sm text-muted-foreground mb-2">漏洞</p>
                   <div className="flex gap-2 flex-wrap">
                     <SeverityBadge severity="critical" count={security.counts.critical} />
                     <SeverityBadge severity="high" count={security.counts.high} />
@@ -266,14 +266,14 @@ export default async function AppDetailPage({ params }: Props) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 text-primary hover:underline"
                   >
-                    View Full Report
+                    查看完整報告
                     <ExternalLink className="h-4 w-4" />
                   </a>
                 </div>
               </CardContent>
             </Card>
           ) : (
-            <p className="text-muted-foreground">No security scan data available.</p>
+            <p className="text-muted-foreground">無可用的安全掃描資料。</p>
           )}
         </TabsContent>
 
@@ -282,11 +282,11 @@ export default async function AppDetailPage({ params }: Props) {
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead>Other App</TableHead>
-                  <TableHead>This App Range</TableHead>
-                  <TableHead>Other Range</TableHead>
-                  <TableHead>Status</TableHead>
-                  <TableHead>Notes</TableHead>
+                  <TableHead>其他應用程式</TableHead>
+                  <TableHead>此應用程式範圍</TableHead>
+                  <TableHead>其他範圍</TableHead>
+                  <TableHead>狀態</TableHead>
+                  <TableHead>備註</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -315,7 +315,7 @@ export default async function AppDetailPage({ params }: Props) {
               </TableBody>
             </Table>
           ) : (
-            <p className="text-muted-foreground">No compatibility rules defined for this app.</p>
+            <p className="text-muted-foreground">此應用程式尚未定義相容性規則。</p>
           )}
         </TabsContent>
       </Tabs>

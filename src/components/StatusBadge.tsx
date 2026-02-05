@@ -13,9 +13,9 @@ const statusStyles: Record<CompatibilityStatus, string> = {
 };
 
 const statusLabels: Record<CompatibilityStatus, string> = {
-  compatible: "Compatible",
-  incompatible: "Incompatible",
-  unverified: "Unverified",
+  compatible: "相容",
+  incompatible: "不相容",
+  unverified: "未驗證",
 };
 
 export function StatusBadge({ status }: StatusBadgeProps) {

@@ -5,13 +5,13 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { href: "/", label: "Dashboard" },
-  { href: "/products", label: "Products" },
-  { href: "/apps", label: "Apps" },
-  { href: "/releases", label: "Releases" },
-  { href: "/compatibility", label: "Compatibility" },
-  { href: "/security", label: "Security" },
-  { href: "/docs", label: "Docs" },
+  { href: "/", label: "儀表板" },
+  { href: "/products", label: "產品" },
+  { href: "/apps", label: "應用程式" },
+  { href: "/releases", label: "版本發布" },
+  { href: "/compatibility", label: "相容性" },
+  { href: "/security", label: "安全性" },
+  { href: "/docs", label: "文件" },
 ];
 
 export function Navbar() {
@@ -22,7 +22,7 @@ export function Navbar() {
       <div className="container mx-auto px-4">
         <div className="flex h-14 items-center">
           <Link href="/" className="font-semibold text-lg mr-8">
-            Product Portal
+            產品入口網站
           </Link>
           <div className="flex gap-6">
             {navLinks.map((link) => {

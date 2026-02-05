@@ -11,9 +11,15 @@ const channelStyles: Record<string, string> = {
   dev: "bg-purple-100 text-purple-800 hover:bg-purple-100",
 };
 
+const channelLabels: Record<string, string> = {
+  prod: "正式版",
+  staging: "測試版",
+  dev: "開發版",
+};
+
 export function ChannelBadge({ channel }: ChannelBadgeProps) {
   const ch = channel?.toLowerCase() || "prod";
-  const label = ch.charAt(0).toUpperCase() + ch.slice(1);
+  const label = channelLabels[ch] || ch;
   return (
     <Badge variant="secondary" className={cn(channelStyles[ch])}>
       {label}

@@ -15,10 +15,17 @@ const severityStyles: Record<Severity, string> = {
   low: "bg-blue-500 hover:bg-blue-500 text-white",
 };
 
+const severityLabels: Record<Severity, string> = {
+  critical: "嚴重",
+  high: "高",
+  medium: "中",
+  low: "低",
+};
+
 export function SeverityBadge({ severity, count }: SeverityBadgeProps) {
-  const label = count !== undefined ? `${count} ${severity}` : severity;
+  const label = count !== undefined ? `${count} ${severityLabels[severity]}` : severityLabels[severity];
   return (
-    <Badge className={cn(severityStyles[severity], "capitalize")}>
+    <Badge className={cn(severityStyles[severity])}>
       {label}
     </Badge>
   );

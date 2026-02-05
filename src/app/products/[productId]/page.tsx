@@ -71,17 +71,17 @@ export default async function ProductDetailPage({ params }: Props) {
 
       <Tabs defaultValue="overview">
         <TabsList>
-          <TabsTrigger value="overview">Overview</TabsTrigger>
-          <TabsTrigger value="apps">Apps ({apps.length})</TabsTrigger>
-          <TabsTrigger value="releases">Releases ({productReleases.length})</TabsTrigger>
-          <TabsTrigger value="compatibility">Compatibility</TabsTrigger>
+          <TabsTrigger value="overview">概覽</TabsTrigger>
+          <TabsTrigger value="apps">應用程式 ({apps.length})</TabsTrigger>
+          <TabsTrigger value="releases">版本發布 ({productReleases.length})</TabsTrigger>
+          <TabsTrigger value="compatibility">相容性</TabsTrigger>
         </TabsList>
 
         <TabsContent value="overview" className="mt-6">
           <div className="grid gap-6 md:grid-cols-2">
             <Card>
               <CardHeader>
-                <CardTitle>Description</CardTitle>
+                <CardTitle>說明</CardTitle>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground whitespace-pre-line">
@@ -92,7 +92,7 @@ export default async function ProductDetailPage({ params }: Props) {
 
             <Card>
               <CardHeader>
-                <CardTitle>Owners</CardTitle>
+                <CardTitle>負責人</CardTitle>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-3">
@@ -118,10 +118,10 @@ export default async function ProductDetailPage({ params }: Props) {
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead>Name</TableHead>
-                <TableHead>Platform</TableHead>
-                <TableHead>Latest Version</TableHead>
-                <TableHead>Repository</TableHead>
+                <TableHead>名稱</TableHead>
+                <TableHead>平台</TableHead>
+                <TableHead>最新版本</TableHead>
+                <TableHead>程式碼庫</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
@@ -179,12 +179,12 @@ export default async function ProductDetailPage({ params }: Props) {
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead>App A</TableHead>
-                  <TableHead>Range</TableHead>
-                  <TableHead>App B</TableHead>
-                  <TableHead>Range</TableHead>
-                  <TableHead>Status</TableHead>
-                  <TableHead>Notes</TableHead>
+                  <TableHead>應用程式 A</TableHead>
+                  <TableHead>範圍</TableHead>
+                  <TableHead>應用程式 B</TableHead>
+                  <TableHead>範圍</TableHead>
+                  <TableHead>狀態</TableHead>
+                  <TableHead>備註</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -207,7 +207,7 @@ export default async function ProductDetailPage({ params }: Props) {
               </TableBody>
             </Table>
           ) : (
-            <p className="text-muted-foreground">No compatibility rules defined within this product.</p>
+            <p className="text-muted-foreground">此產品尚未定義相容性規則。</p>
           )}
         </TabsContent>
       </Tabs>

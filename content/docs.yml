@@ -1,81 +1,81 @@
 docs:
-  # Product-level documentation
+  # 產品層級文件
   - scope: product
     scopeId: game-platform
-    title: Platform Architecture Overview
+    title: 平台架構概覽
     type: ADR
     url: https://docs.example.com/game-platform/architecture
-    owner: Marcus Johnson
+    owner: 強森馬可斯
 
   - scope: product
     scopeId: game-platform
-    title: Getting Started Guide
+    title: 入門指南
     type: Guide
     url: https://docs.example.com/game-platform/getting-started
-    owner: Sarah Chen
+    owner: 陳曉華
 
-  # Web Portal docs
+  # 網頁入口文件
   - scope: app
     scopeId: web-portal
-    title: Web Portal API Reference
+    title: 網頁入口 API 參考
     type: API
     url: https://docs.example.com/web-portal/api
-    owner: Alex Rivera
+    owner: 亞歷克斯·里維拉
 
   - scope: app
     scopeId: web-portal
-    title: Authentication Flow Guide
+    title: 認證流程指南
     type: Guide
     url: https://docs.example.com/web-portal/auth-guide
-    owner: Alex Rivera
+    owner: 亞歷克斯·里維拉
 
   - scope: app
     scopeId: web-portal
-    title: Incident Response Runbook
+    title: 事件回應操作手冊
     type: Runbook
     url: https://docs.example.com/web-portal/incident-runbook
-    owner: DevOps Team
+    owner: 維運團隊
 
-  # Desktop Client docs
+  # 桌面應用程式文件
   - scope: app
     scopeId: desktop-client
-    title: Desktop Client SDK
+    title: 桌面應用程式 SDK
     type: API
     url: https://docs.example.com/desktop-client/sdk
-    owner: Chris Wong
+    owner: 克里斯·王
 
   - scope: app
     scopeId: desktop-client
-    title: Auto-Update System ADR
+    title: 自動更新系統架構決策
     type: ADR
     url: https://docs.example.com/desktop-client/adr-auto-update
-    owner: Chris Wong
+    owner: 克里斯·王
 
   - scope: app
     scopeId: desktop-client
-    title: Overlay Integration Guide
+    title: 覆蓋層整合指南
     type: Guide
     url: https://docs.example.com/desktop-client/overlay-guide
-    owner: Chris Wong
+    owner: 克里斯·王
 
-  # Mobile App docs
+  # 行動應用程式文件
   - scope: app
     scopeId: mobile-app
-    title: Mobile API Reference
+    title: 行動 API 參考
     type: API
     url: https://docs.example.com/mobile-app/api
-    owner: Jordan Lee
+    owner: 喬丹·李
 
   - scope: app
     scopeId: mobile-app
-    title: Push Notification Setup
+    title: 推播通知設定
     type: Guide
     url: https://docs.example.com/mobile-app/push-notifications
-    owner: Jordan Lee
+    owner: 喬丹·李
 
   - scope: app
     scopeId: mobile-app
-    title: Mobile Release Runbook
+    title: 行動版發布操作手冊
     type: Runbook
     url: https://docs.example.com/mobile-app/release-runbook
-    owner: DevOps Team
+    owner: 維運團隊

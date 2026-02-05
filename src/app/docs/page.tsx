@@ -21,8 +21,8 @@ export default function DocsPage() {
   return (
     <div>
       <PageHeader
-        title="Documentation"
-        description="Curated documentation links organized by product and app"
+        title="文件"
+        description="依產品和應用程式整理的文件連結"
       />
 
       {/* Product-level docs */}
@@ -62,7 +62,7 @@ export default function DocsPage() {
                   {doc.owner && (
                     <CardContent>
                       <p className="text-sm text-muted-foreground">
-                        Owner: {doc.owner}
+                        負責人：{doc.owner}
                       </p>
                     </CardContent>
                   )}
@@ -103,7 +103,7 @@ export default function DocsPage() {
                 {doc.owner && (
                   <CardContent>
                     <p className="text-sm text-muted-foreground">
-                      Owner: {doc.owner}
+                      負責人：{doc.owner}
                     </p>
                   </CardContent>
                 )}

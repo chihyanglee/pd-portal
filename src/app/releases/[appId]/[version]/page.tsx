@@ -26,7 +26,7 @@ export default async function ReleaseDetailPage({ params }: Props) {
 
   const app = getApp(appId);
 
-  const formattedDate = new Date(release.date).toLocaleDateString("en-US", {
+  const formattedDate = new Date(release.date).toLocaleDateString("zh-TW", {
     year: "numeric",
     month: "long",
     day: "numeric",
@@ -40,14 +40,14 @@ export default async function ReleaseDetailPage({ params }: Props) {
         <div className="flex gap-2">
           <ChannelBadge channel={release.channel} />
           {release.breaking.length > 0 && (
-            <Badge variant="destructive">Breaking Changes</Badge>
+            <Badge variant="destructive">重大變更</Badge>
           )}
         </div>
       </PageHeader>
 
       <div className="mb-6 text-muted-foreground">
         <p>
-          Released on {formattedDate} •{" "}
+          發布於 {formattedDate} •{" "}
           <Link href={`/apps/${appId}`} className="hover:underline">
             {app?.name || appId}
           </Link>
@@ -72,7 +72,7 @@ export default async function ReleaseDetailPage({ params }: Props) {
           {release.highlights.length > 0 && (
             <Card>
               <CardHeader>
-                <CardTitle className="text-base">Highlights</CardTitle>
+                <CardTitle className="text-base">重點</CardTitle>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2">
@@ -91,7 +91,7 @@ export default async function ReleaseDetailPage({ params }: Props) {
             <Card className="border-destructive">
               <CardHeader>
                 <CardTitle className="text-base text-destructive">
-                  Breaking Changes
+                  重大變更
                 </CardTitle>
               </CardHeader>
               <CardContent>
@@ -110,7 +110,7 @@ export default async function ReleaseDetailPage({ params }: Props) {
           {release.relatedLinks.length > 0 && (
             <Card>
               <CardHeader>
-                <CardTitle className="text-base">Related Links</CardTitle>
+                <CardTitle className="text-base">相關連結</CardTitle>
               </CardHeader>
               <CardContent>
                 <ul className="space-y-2">

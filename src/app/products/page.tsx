@@ -32,17 +32,17 @@ export default async function ProductsPage() {
   return (
     <div>
       <PageHeader
-        title="Products"
-        description="All products and their applications"
+        title="產品"
+        description="所有產品及其應用程式"
       />
 
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead>Name</TableHead>
-            <TableHead>Tags</TableHead>
-            <TableHead className="text-center">Apps</TableHead>
-            <TableHead>Latest Release</TableHead>
+            <TableHead>名稱</TableHead>
+            <TableHead>標籤</TableHead>
+            <TableHead className="text-center">應用程式</TableHead>
+            <TableHead>最新發布</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>
@@ -69,7 +69,7 @@ export default async function ProductsPage() {
               <TableCell>
                 {product.latestReleaseDate
                   ? new Date(product.latestReleaseDate).toLocaleDateString(
-                      "en-US",
+                      "zh-TW",
                       { year: "numeric", month: "short", day: "numeric" }
                     )
                   : "—"}

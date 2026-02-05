@@ -5,8 +5,8 @@ interface PlatformBadgeProps {
 }
 
 const platformLabels: Record<string, string> = {
-  web: "Web",
-  desktop: "Desktop",
+  web: "網頁版",
+  desktop: "桌面版",
   ios: "iOS",
   android: "Android",
   "ios/android": "iOS/Android",

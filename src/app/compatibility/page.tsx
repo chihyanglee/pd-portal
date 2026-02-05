@@ -22,20 +22,20 @@ export default function CompatibilityPage() {
   return (
     <div>
       <PageHeader
-        title="Compatibility"
-        description="Version compatibility rules between applications"
+        title="相容性"
+        description="應用程式之間的版本相容性規則"
       />
 
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead>App A</TableHead>
-            <TableHead>Version Range</TableHead>
-            <TableHead>App B</TableHead>
-            <TableHead>Version Range</TableHead>
-            <TableHead>Status</TableHead>
-            <TableHead>Notes</TableHead>
-            <TableHead>Evidence</TableHead>
+            <TableHead>應用程式 A</TableHead>
+            <TableHead>版本範圍</TableHead>
+            <TableHead>應用程式 B</TableHead>
+            <TableHead>版本範圍</TableHead>
+            <TableHead>狀態</TableHead>
+            <TableHead>備註</TableHead>
+            <TableHead>證據</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>

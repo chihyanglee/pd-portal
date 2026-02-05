@@ -19,18 +19,18 @@ export default function AppsPage() {
   return (
     <div>
       <PageHeader
-        title="Apps"
-        description="All applications across products"
+        title="應用程式"
+        description="所有產品的應用程式"
       />
 
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead>Name</TableHead>
-            <TableHead>Product</TableHead>
-            <TableHead>Platform</TableHead>
-            <TableHead>Latest Version</TableHead>
-            <TableHead>Repository</TableHead>
+            <TableHead>名稱</TableHead>
+            <TableHead>產品</TableHead>
+            <TableHead>平台</TableHead>
+            <TableHead>最新版本</TableHead>
+            <TableHead>程式碼庫</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>
@@ -70,7 +70,7 @@ export default function AppsPage() {
                     className="flex items-center gap-1 text-muted-foreground hover:text-foreground"
                   >
                     <ExternalLink className="h-4 w-4" />
-                    <span className="sr-only">Repository</span>
+                    <span className="sr-only">程式碼庫</span>
                   </a>
                 </TableCell>
               </TableRow>

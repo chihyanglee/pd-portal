@@ -1,33 +1,33 @@
 apps:
   - appId: web-portal
     productId: game-platform
-    name: Web Portal
+    name: 網頁入口
     platform: web
     description: |
-      Browser-based interface for managing game library, purchases, and account settings.
-      Supports all modern browsers with responsive design for mobile web.
+      基於瀏覽器的介面，用於管理遊戲庫、購買和帳戶設定。
+      支援所有現代瀏覽器，並針對行動網頁採用響應式設計。
     repoUrl: https://github.com/example/game-platform-web
     latestVersion: "3.4.0"
     docsRootUrl: https://docs.example.com/web-portal
 
   - appId: desktop-client
     productId: game-platform
-    name: Desktop Client
+    name: 桌面應用程式
     platform: desktop
     description: |
-      Native desktop application for Windows and macOS. Provides game downloads,
-      automatic updates, overlay features, and offline mode support.
+      適用於 Windows 和 macOS 的原生桌面應用程式。提供遊戲下載、
+      自動更新、覆蓋層功能和離線模式支援。
     repoUrl: https://github.com/example/game-platform-desktop
     latestVersion: "2.7.0"
     docsRootUrl: https://docs.example.com/desktop-client
 
   - appId: mobile-app
     productId: game-platform
-    name: Mobile App
+    name: 行動應用程式
     platform: ios/android
     description: |
-      Mobile companion app for iOS and Android. Enables remote game purchases,
-      social features, and streaming games from desktop to mobile device.
+      適用於 iOS 和 Android 的行動伴侶應用程式。支援遠端遊戲購買、
+      社交功能，以及從桌面串流遊戲至行動裝置。
     repoUrl: https://github.com/example/game-platform-mobile
     latestVersion: "1.5.2"
     docsRootUrl: https://docs.example.com/mobile-app

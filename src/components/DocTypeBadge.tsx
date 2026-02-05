@@ -13,10 +13,17 @@ const typeStyles: Record<DocType, string> = {
   ADR: "bg-green-100 text-green-800 hover:bg-green-100",
 };
 
+const typeLabels: Record<DocType, string> = {
+  Guide: "指南",
+  API: "API",
+  Runbook: "操作手冊",
+  ADR: "架構決策",
+};
+
 export function DocTypeBadge({ type }: DocTypeBadgeProps) {
   return (
     <Badge variant="secondary" className={cn(typeStyles[type])}>
-      {type}
+      {typeLabels[type]}
     </Badge>
   );
 }

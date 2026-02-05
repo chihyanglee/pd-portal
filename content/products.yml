@@ -1,22 +1,21 @@
 products:
   - productId: game-platform
-    name: Game Platform
+    name: 遊戲平台
     description: |
-      A comprehensive gaming platform that enables players to discover, purchase,
-      and play games across multiple devices. The platform includes social features,
-      achievement tracking, and cloud save synchronization.
+      一個全面的遊戲平台，讓玩家可以跨多種裝置探索、購買和遊玩遊戲。
+      平台包含社交功能、成就追蹤和雲端存檔同步。
     owners:
-      - name: Sarah Chen
+      - name: 陳曉華
         email: sarah.chen@example.com
-        role: Product Lead
-      - name: Marcus Johnson
+        role: 產品負責人
+      - name: 強森馬可斯
         email: marcus.j@example.com
-        role: Engineering Lead
+        role: 工程負責人
     tags:
-      - gaming
-      - cross-platform
-      - social
-      - cloud-sync
+      - 遊戲
+      - 跨平台
+      - 社交
+      - 雲端同步
     apps:
       - web-portal
       - desktop-client

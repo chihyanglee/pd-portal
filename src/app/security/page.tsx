@@ -19,21 +19,21 @@ export default function SecurityPage() {
   return (
     <div>
       <PageHeader
-        title="Security"
-        description="Security scan summaries for all applications"
+        title="安全性"
+        description="所有應用程式的安全掃描摘要"
       />
 
       <Table>
         <TableHeader>
           <TableRow>
-            <TableHead>App</TableHead>
-            <TableHead>Last Scan</TableHead>
-            <TableHead>Tool</TableHead>
-            <TableHead>Critical</TableHead>
-            <TableHead>High</TableHead>
-            <TableHead>Medium</TableHead>
-            <TableHead>Low</TableHead>
-            <TableHead>Report</TableHead>
+            <TableHead>應用程式</TableHead>
+            <TableHead>上次掃描</TableHead>
+            <TableHead>工具</TableHead>
+            <TableHead>嚴重</TableHead>
+            <TableHead>高</TableHead>
+            <TableHead>中</TableHead>
+            <TableHead>低</TableHead>
+            <TableHead>報告</TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>
@@ -50,7 +50,7 @@ export default function SecurityPage() {
                   </Link>
                 </TableCell>
                 <TableCell>
-                  {new Date(summary.lastScanDate).toLocaleDateString("en-US", {
+                  {new Date(summary.lastScanDate).toLocaleDateString("zh-TW", {
                     year: "numeric",
                     month: "short",
                     day: "numeric",

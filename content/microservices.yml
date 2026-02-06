@@ -1,0 +1,40 @@
+microservices:
+  - serviceId: mobile-auth-service
+    productId: game-platform-mobile
+    name: 認證服務
+    description: |
+      處理行動應用程式的使用者認證、權杖管理和 OAuth 整合。
+    runtime: Node.js
+    repoUrl: https://github.com/example/mobile-auth-service
+
+  - serviceId: mobile-streaming-service
+    productId: game-platform-mobile
+    name: 串流服務
+    description: |
+      管理從桌面到行動裝置的遊戲串流，包含編碼、傳輸和品質適應。
+    runtime: Go
+    repoUrl: https://github.com/example/mobile-streaming-service
+
+  - serviceId: mobile-notification-service
+    productId: game-platform-mobile
+    name: 通知服務
+    description: |
+      處理推播通知的排程、傳送和追蹤。
+    runtime: Node.js
+    repoUrl: https://github.com/example/mobile-notification-service
+
+  - serviceId: mobile-sync-service
+    productId: game-platform-mobile
+    name: 同步服務
+    description: |
+      負責跨裝置資料同步，包含遊戲進度和使用者設定。
+    runtime: Go
+    repoUrl: https://github.com/example/mobile-sync-service
+
+  - serviceId: mobile-analytics-service
+    productId: game-platform-mobile
+    name: 分析服務
+    description: |
+      收集和處理行動應用程式的使用數據和效能指標。
+    runtime: Python
+    repoUrl: https://github.com/example/mobile-analytics-service

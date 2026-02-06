@@ -2,7 +2,10 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useTheme } from "next-themes";
+import { Sun, Moon } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { useEffect, useState } from "react";
 
 const navLinks = [
   { href: "/", label: "儀表板" },
@@ -16,6 +19,10 @@ const navLinks = [
 
 export function Navbar() {
   const pathname = usePathname();
+  const { resolvedTheme, setTheme } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => setMounted(true), []);
 
   return (
     <nav className="border-b bg-background">
@@ -44,6 +51,17 @@ export function Navbar() {
               );
             })}
           </div>
+          <button
+            onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+            className="ml-auto rounded-md p-2 text-muted-foreground hover:text-foreground hover:bg-accent transition-colors"
+            aria-label="切換主題"
+          >
+            {mounted ? (
+              resolvedTheme === "dark" ? <Sun size={18} /> : <Moon size={18} />
+            ) : (
+              <span className="inline-block w-[18px] h-[18px]" />
+            )}
+          </button>
         </div>
       </div>
     </nav>

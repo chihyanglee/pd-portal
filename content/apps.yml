@@ -22,7 +22,7 @@ apps:
     docsRootUrl: https://docs.example.com/desktop-client
 
   - appId: mobile-app
-    productId: game-platform
+    productId: game-platform-mobile
     name: 行動應用程式
     platform: ios/android
     description: |

@@ -16,7 +16,18 @@ products:
       - 跨平台
       - 社交
       - 雲端同步
-    apps:
-      - web-portal
-      - desktop-client
-      - mobile-app
+
+  - productId: game-platform-mobile
+    parentProductId: game-platform
+    name: 行動遊戲平台
+    description: |
+      適用於 iOS 和 Android 的行動伴侶應用程式。支援遠端遊戲購買、
+      社交功能，以及從桌面串流遊戲至行動裝置。
+    owners:
+      - name: 喬丹·李
+        email: jordan.lee@example.com
+        role: 產品負責人
+    tags:
+      - 行動
+      - 串流
+      - 社交

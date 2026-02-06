@@ -6,11 +6,11 @@ export interface Owner {
 
 export interface Product {
   productId: string;
+  parentProductId?: string;  // For sub-products (max 2 levels)
   name: string;
   description: string;
   owners: Owner[];
   tags: string[];
-  apps: string[];
 }
 
 export interface App {
@@ -24,13 +24,22 @@ export interface App {
   docsRootUrl?: string;
 }
 
+export interface Microservice {
+  serviceId: string;
+  productId: string;
+  name: string;
+  description: string;
+  runtime: string;
+  repoUrl: string;
+}
+
 export interface RelatedLink {
   title: string;
   url: string;
 }
 
 export interface Release {
-  appId: string;
+  productId: string;  // Changed from appId - releases are per product
   version: string;
   date: string;
   channel?: string;
